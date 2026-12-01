@@ -141,3 +141,6 @@ a.tel{color:inherit;text-decoration:none}a.tel:hover b{color:var(--teal)}a.tel:h
 .g4 .card .tx{padding:10px 4px 4px}
 .g4 .card h3{font-size:13.5px;line-height:1.3}
 }
+.box.info{flex-direction:row;align-items:center;gap:16px;padding:22px 26px}
+.box.info .qi{flex:none}
+.box.info>div{min-width:0}
