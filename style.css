@@ -144,3 +144,4 @@ a.tel{color:inherit;text-decoration:none}a.tel:hover b{color:var(--teal)}a.tel:h
 .box.info{flex-direction:row;align-items:center;gap:16px;padding:22px 26px}
 .box.info .qi{flex:none}
 .box.info>div{min-width:0}
+@media(max-width:560px){header .logo img{height:54px;margin:-4px 0}}
