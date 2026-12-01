@@ -1,0 +1,5 @@
+Déposez ici vos photos (format .jpg) avec ces noms exacts :
+hero (accueil, format portrait), labo (accueil + page Le laboratoire),
+f1 f2 f3 f4 f5 (5 cartes de l'accueil), d1 d2 d3 (3 cartes "Découvrir"),
+a1 à a8 (page Activités), equipements, qualite, stages (portrait).
+Tant qu'une photo est absente, un fond coloré s'affiche.
