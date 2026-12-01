@@ -77,6 +77,58 @@ footer{background:var(--navy);border-top:0;padding:56px 0 22px;font-size:14.5px;
 .lang{display:flex;gap:2px;font-weight:700;font-size:13.5px}.lang span{padding:6px 12px;border-radius:999px;opacity:.5;cursor:default}.lang .on{background:#2b3a78;opacity:1}
 .hero{position:relative}.hero .wrap{position:relative;z-index:1}
 .hero-bg{position:absolute;right:0;top:0;bottom:0;width:64%;background:url(assets/img/hero.jpg) center/cover no-repeat;-webkit-mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,.55) 16%,#000 44%),linear-gradient(to bottom,#000 78%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,.55) 16%,#000 44%),linear-gradient(to bottom,#000 78%,transparent);mask-composite:intersect}
-@media(max-width:900px){.top .tag1{display:none}.top .wrap{justify-content:space-between}.top .r{gap:14px;width:100%;justify-content:space-between}.lang span:not(.on){display:none}
+@media(max-width:900px){.top .tag1{display:none}.top .wrap{justify-content:space-between}.top .r{gap:14px;width:100%;justify-content:space-between}
 .hero-bg{position:relative;width:100%;height:260px;-webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent);mask-image:linear-gradient(to bottom,#000 55%,transparent);-webkit-mask-composite:source-over;mask-composite:add}.hero{padding-top:0}.hero .wrap{margin-top:-30px}.vis{display:none}}
-@media(max-width:560px){.top .em{display:none}.wrap{padding:0 20px}}
+@media(max-width:560px){.top .wa{display:none}.wrap{padding:0 20px}}
+
+/* sélecteur de langue */
+.lang button{font:inherit;color:inherit;background:none;border:0;padding:6px 12px;border-radius:999px;opacity:.55;cursor:pointer}
+.lang button.on{background:#2b3a78;opacity:1}
+.lang button[lang=ar]{font-family:"Almarai",sans-serif}
+@media(max-width:560px){
+.top .r{gap:8px}.top .em{font-size:13px;gap:6px}.lang button{padding:5px 10px}
+.g5{grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+.g5 .card{padding:8px}
+.g5 .card .tx{padding:10px 4px 4px;gap:4px}
+.g5 .card h3{font-size:14.5px}
+.g5 .card p{font-size:12.5px;line-height:1.4}
+.g5 .card .arr{width:30px;height:30px}
+.g5>.card:last-child{grid-column:1/-1;flex-direction:row;align-items:center;gap:12px}
+.g5>.card:last-child .ph{width:42%;flex:none}
+.panel{padding:18px 16px;border-radius:22px}
+.panel h2{font-size:19px}
+.qg{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
+.qg a{flex-direction:row;align-items:center;gap:10px;padding:10px 12px}
+.qg a:last-child{grid-column:1/-1}
+.qg p,.qg .go{display:none}
+.qi{width:36px;height:36px;border-radius:10px;flex:none}.qi svg{width:18px;height:18px}
+.qg h3{font-size:13.5px;line-height:1.25}
+}
+@media(max-width:380px){.top .em{font-size:12px}.top .em svg{display:none}}
+
+/* arabe / RTL */
+html[dir=rtl] body{font-family:"Almarai","Plus Jakarta Sans",system-ui,sans-serif;line-height:1.75}
+html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3,html[dir=rtl] h4{letter-spacing:0;line-height:1.4}
+html[dir=rtl] .eyebrow{letter-spacing:0;text-transform:none}
+html[dir=rtl] button,html[dir=rtl] input,html[dir=rtl] select,html[dir=rtl] textarea{font-family:inherit}
+.ltr{direction:ltr;unicode-bidi:isolate}
+html[dir=rtl] .hero{background:linear-gradient(260deg,#fff 30%,#eef4ff 100%)}
+html[dir=rtl] #burger{margin-left:0;margin-right:auto}
+html[dir=rtl] .bar>div+div{border-left:0;border-right:1px solid rgba(255,255,255,.3)}
+html[dir=rtl] .help::after{right:auto;left:-60px;box-shadow:110px 40px 0 -60px rgba(255,255,255,.07)}
+html[dir=rtl] .ph2::after{right:auto;left:-40px}
+html[dir=rtl] svg path[d="M5 12h14M13 6l6 6-6 6"]{transform-box:fill-box;transform-origin:center;transform:scaleX(-1)}
+@media(min-width:901px){
+html[dir=rtl] .hero-bg{right:auto;left:0;-webkit-mask-image:linear-gradient(to left,transparent 0,rgba(0,0,0,.55) 16%,#000 44%),linear-gradient(to bottom,#000 78%,transparent);mask-image:linear-gradient(to left,transparent 0,rgba(0,0,0,.55) 16%,#000 44%),linear-gradient(to bottom,#000 78%,transparent)}
+html[dir=rtl] .blob{right:auto;left:12%}
+html[dir=rtl] .vis .ph{left:22%;right:10%}
+html[dir=rtl] .float{right:auto;left:0}
+html[dir=rtl] .mission{right:auto;left:-18px}
+}
+@media(max-width:900px){
+html[dir=rtl] .mission{right:auto;left:12px}
+html[dir=rtl] .bar>div:nth-child(3){border-right:0}
+}
+.cg>*,.box{min-width:0}.box{overflow-wrap:anywhere}
+.two>*{min-width:0}.form input,.form select,.form textarea{min-width:0;width:100%;box-sizing:border-box}
+html[dir=rtl] body,html[dir=rtl] body *{font-family:"Almarai",system-ui,sans-serif}
