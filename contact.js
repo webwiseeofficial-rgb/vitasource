@@ -1,0 +1,1 @@
+document.getElementById('f').onsubmit=function(e){e.preventDefault();var f=e.target;location.href='mailto:contact@vitasource.dz?subject='+encodeURIComponent(f.s.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+' '+f.t.value)};
