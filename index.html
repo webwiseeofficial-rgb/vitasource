@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratoire VitaSource | Compléments alimentaires, Chetouane – Tlemcen</title>
+<meta name="description" content="Laboratoire algérien de conception, formulation, développement et fabrication de compléments alimentaires, implanté à Chetouane (Tlemcen).">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#303292;--blue-d:#1f2166;--ice:#eef0fa;--ink:#1b1d3a;--mute:#5b5e82;--line:#d9dcf0;--sun:#f4b63f;--w:1120px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Outfit,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65;font-size:18px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+header img{height:48px;display:block}
+nav{display:flex;gap:26px;font-size:16px}
+nav a{text-decoration:none;color:var(--mute);font-weight:500}
+nav a:hover{color:var(--blue)}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:999px;transition:background .2s}
+.btn:hover{background:var(--blue-d)}
+.btn.alt{background:transparent;color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}
+.btn.alt:hover{background:var(--ice)}
+.hero{position:relative;overflow:hidden;background:var(--ice)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;min-height:560px;padding-top:56px;padding-bottom:56px}
+h1{font-size:clamp(38px,5.6vw,68px);line-height:1.06;font-weight:600;letter-spacing:-.02em;color:var(--blue)}
+.hero p{max-width:34em;margin:24px 0 32px;color:var(--mute);font-size:20px}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+.dots{width:100%;max-width:420px;justify-self:end}
+.dots circle{fill:var(--blue);transform-box:fill-box;transform-origin:center;animation:pop .9s cubic-bezier(.2,.8,.2,1) both}
+.dots circle.s{fill:var(--sun)}
+@keyframes pop{from{opacity:0;transform:translate(var(--x,0),var(--y,-60px)) scale(.2)}to{opacity:1;transform:none}}
+section{padding:88px 0}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.15;font-weight:600;letter-spacing:-.01em;color:var(--blue);margin-bottom:20px}
+h3{font-size:22px;font-weight:600;margin-bottom:10px}
+.lead{max-width:40em;color:var(--mute);font-size:20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+ul.plain{list-style:none;padding:0}
+ul.plain li{padding:14px 0 14px 34px;border-top:1px solid var(--line);position:relative}
+ul.plain li:last-child{border-bottom:1px solid var(--line)}
+ul.plain li::before{content:"";position:absolute;left:4px;top:23px;width:12px;height:12px;border-radius:50%;background:var(--blue)}
+.tint{background:var(--ice)}
+.steps{list-style:none;padding:0;counter-reset:s;max-width:760px;margin-top:36px;border-left:2px solid var(--blue);margin-left:18px}
+.steps li{counter-increment:s;position:relative;padding:6px 0 22px 40px}
+.steps li::before{content:counter(s);position:absolute;left:-19px;top:2px;width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;font-weight:600;display:grid;place-items:center;font-size:16px}
+.steps li:nth-child(5)::before,.steps li:nth-child(8)::before{background:var(--sun);color:var(--ink)}
+.quality{background:var(--blue);color:#fff}
+.quality h2{color:#fff}
+.quality .lead{color:#dfe1f7}
+.pills{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+.pills span{border:2px solid rgba(255,255,255,.55);border-radius:999px;padding:8px 20px;font-weight:600}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.mv div{border-top:4px solid var(--blue);padding-top:20px}
+.mv .vision{border-top-color:var(--sun)}
+.contact{background:var(--ice)}
+.contact dl{display:grid;grid-template-columns:auto 1fr;gap:12px 28px;margin-top:28px}
+.contact dt{font-weight:600;color:var(--blue)}
+footer{padding:32px 0;font-size:15px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:860px){
+ nav{display:none}.hero .wrap,.two,.mv{grid-template-columns:1fr;gap:36px}
+ .hero .wrap{min-height:0}.dots{max-width:260px;justify-self:start}section{padding:64px 0}body{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){.dots circle{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a href="#accueil" aria-label="Laboratoire VitaSource, accueil"><img src="assets/logo.svg" alt="Laboratoire VitaSource"></a>
+  <nav aria-label="Navigation principale">
+   <a href="#presentation">Le laboratoire</a><a href="#activites">Activités</a><a href="#fabrication">Fabrication</a><a href="#qualite">Qualité</a><a href="#stages">Stages</a><a href="#contact">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<main id="accueil">
+<div class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Des compléments alimentaires formulés et fabriqués en Algérie.</h1>
+   <p>Du développement de la formule au conditionnement final, le Laboratoire VitaSource maîtrise toute la chaîne depuis Chetouane, wilaya de Tlemcen.</p>
+   <div class="btns"><a class="btn" href="#contact">Nous contacter</a><a class="btn alt" href="#fabrication">Voir notre processus</a></div>
+  </div>
+  <svg class="dots" viewBox="0 0 400 400" role="img" aria-label="Particules et gélules évoquant la formulation">
+   <g>
+    <circle cx="70" cy="90" r="22" style="animation-delay:.05s;--x:-40px"/>
+    <circle cx="170" cy="50" r="16" style="animation-delay:.15s"/>
+    <circle cx="280" cy="80" r="26" style="animation-delay:.25s;--x:40px"/>
+    <circle cx="350" cy="170" r="14" class="s" style="animation-delay:.35s"/>
+    <circle cx="120" cy="170" r="12" style="animation-delay:.45s"/>
+    <circle cx="230" cy="160" r="34" style="animation-delay:.55s"/>
+    <circle cx="50" cy="250" r="18" class="s" style="animation-delay:.65s;--x:-40px"/>
+    <circle cx="150" cy="290" r="28" style="animation-delay:.75s"/>
+    <circle cx="300" cy="270" r="20" style="animation-delay:.85s;--x:40px"/>
+    <circle cx="230" cy="350" r="14" style="animation-delay:.95s"/>
+    <circle cx="350" cy="350" r="10" style="animation-delay:1.05s"/>
+    <circle cx="70" cy="350" r="12" style="animation-delay:1.15s"/>
+   </g>
+  </svg>
+ </div>
+</div>
+
+<section id="presentation">
+ <div class="wrap two">
+  <div>
+   <h2>Un laboratoire au service de l’industrie nutritionnelle nationale</h2>
+   <p class="lead">Le Laboratoire VitaSource est spécialisé dans la conception, la formulation, le développement et la fabrication de compléments alimentaires.</p>
+  </div>
+  <div>
+   <p>Il s’appuie sur une approche qui réunit le développement scientifique des formulations, la maîtrise des procédés industriels, la qualité des matières premières et le respect des exigences d’hygiène et de sécurité applicables à la fabrication des compléments alimentaires.</p>
+  </div>
+ </div>
+</section>
+
+<section id="activites" class="tint">
+ <div class="wrap">
+  <h2>Nos domaines d’activité</h2>
+  <div class="two">
+   <ul class="plain">
+    <li>Recherche et développement de formulations de compléments alimentaires</li>
+    <li>Conception et optimisation des formules</li>
+    <li>Sélection des matières entrant dans la fabrication</li>
+    <li>Fabrication industrielle de compléments alimentaires</li>
+   </ul>
+   <ul class="plain">
+    <li>Encapsulation et conditionnement</li>
+    <li>Développement de produits innovants</li>
+    <li>Contrôle des processus de production et traçabilité</li>
+    <li>Développement de marques et de gammes de produits nutritionnels</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="equipements">
+ <div class="wrap two">
+  <div>
+   <h2>Équipements et moyens de production</h2>
+   <p class="lead">Des équipements industriels pour assurer les différentes opérations de fabrication et de conditionnement.</p>
+  </div>
+  <ul class="plain">
+   <li>Pesée et préparation des matières premières</li>
+   <li>Mélange et homogénéisation des poudres</li>
+   <li>Machine d’encapsulation de gélules</li>
+   <li>Ligne de conditionnement en blisters</li>
+   <li>Mise en étuis et cartonnage</li>
+   <li>Ligne de remplissage et de conditionnement en flacons</li>
+   <li>Étiquetage et emballage secondaire</li>
+  </ul>
+ </div>
+</section>
+
+<section id="fabrication" class="tint">
+ <div class="wrap">
+  <h2>De l’idée au produit fini : notre processus</h2>
+  <p class="lead">La fabrication d’un complément alimentaire repose sur un processus organisé en dix étapes.</p>
+  <ol class="steps">
+   <li>Identification du besoin et définition du produit</li>
+   <li>Recherche, conception et élaboration de la formulation</li>
+   <li>Sélection des matières premières et vérification de leur conformité documentaire</li>
+   <li>Réception et stockage des matières premières</li>
+   <li>Pesée des ingrédients selon la formule validée</li>
+   <li>Mélange et homogénéisation</li>
+   <li>Fabrication des gélules ou préparation du produit destiné au conditionnement</li>
+   <li>Conditionnement primaire : blister ou flacon</li>
+   <li>Conditionnement secondaire : étui, étiquetage et mise en carton</li>
+   <li>Contrôle, traçabilité, stockage et préparation à la distribution</li>
+  </ol>
+ </div>
+</section>
+
+<section id="qualite" class="quality">
+ <div class="wrap">
+  <h2>La qualité et la sécurité au cœur de nos activités</h2>
+  <p class="lead">Une attention particulière est accordée à l’hygiène du personnel, à la propreté des locaux et des équipements, à la maîtrise des opérations de fabrication, à la traçabilité des matières premières et des produits finis, ainsi qu’à la prévention des risques de contamination.</p>
+  <div class="pills"><span>Bonnes pratiques de fabrication (GMP)</span><span>Bonnes pratiques d’hygiène</span><span>Principes HACCP</span></div>
+  <p class="lead">Notre démarche de maîtrise de la qualité s’inspire de ces référentiels, dans le respect des exigences réglementaires applicables.</p>
+ </div>
+</section>
+
+<section id="mission">
+ <div class="wrap mv">
+  <div>
+   <h2>Notre mission</h2>
+   <p>Concevoir et fabriquer des compléments alimentaires de qualité, répondant aux besoins du marché et contribuant au bien-être des consommateurs.</p>
+  </div>
+  <div class="vision">
+   <h2>Notre vision</h2>
+   <p>Participer à l’émergence d’une industrie algérienne compétitive dans le domaine des compléments alimentaires, en valorisant les compétences nationales, l’innovation, la maîtrise technologique et le développement de produits fiables.</p>
+  </div>
+ </div>
+</section>
+
+<section id="stages" class="tint">
+ <div class="wrap two">
+  <div>
+   <h2>Formation et accueil des stagiaires</h2>
+   <p class="lead">VitaSource participe à la formation professionnelle et au développement des compétences techniques en accueillant des stagiaires issus de différentes filières.</p>
+  </div>
+  <div>
+   <p>L’environnement de stage permet de découvrir les différentes étapes du développement d’un complément alimentaire, de la conception de la formule à la fabrication industrielle, en passant par le conditionnement, le contrôle des opérations et la préparation du produit fini à la commercialisation.</p>
+   <p style="margin-top:16px">Les stagiaires peuvent bénéficier d’observations techniques et d’applications pratiques encadrées, adaptées à leur niveau de formation et aux activités du laboratoire.</p>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="wrap">
+  <h2>Contact</h2>
+  <p class="lead">Un projet de formulation, de fabrication ou une demande de stage ? Écrivez-nous.</p>
+  <dl>
+   <dt>Adresse</dt><dd>Chetouane, wilaya de Tlemcen, Algérie</dd>
+   <dt>Téléphone</dt><dd><a href="tel:+213000000000">+213 XX XX XX XX</a></dd>
+   <dt>Email</dt><dd><a href="mailto:contact@vitasource.dz">contact@vitasource.dz</a></dd>
+  </dl>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap"><span>© 2026 Laboratoire VitaSource. Tous droits réservés.</span><span>Chetouane, Tlemcen – Algérie</span></div>
+</footer>
+</body>
+</html>
