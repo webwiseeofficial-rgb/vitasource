@@ -1,1 +1,15 @@
-{ "cleanUrls": true }
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/equipements",
+      "destination": "/activites",
+      "permanent": true
+    },
+    {
+      "source": "/equipements.html",
+      "destination": "/activites",
+      "permanent": true
+    }
+  ]
+}
