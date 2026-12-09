@@ -1,5 +1,7 @@
 Déposez ici vos photos (format .jpg) avec ces noms exacts :
 hero (accueil, format portrait), labo (accueil + page Le laboratoire),
 f1 f2 f3 f4 f5 (5 cartes de l'accueil), d1 d2 d3 (3 cartes "Découvrir"),
-a1 à a8 (page Activités), equipements, qualite, stages (portrait).
-Tant qu'une photo est absente, un fond coloré s'affiche.
+a1 à a6 (page Activités, une photo par domaine, dans l'ordre), qualite, stages (portrait),
+fondateur (portrait de Mohamed LOUHIBI, page Le laboratoire),
+g1 à g5 (page Nos marques, une photo par gamme VIEQUILIBRE, facultatif).
+Tant qu'une photo est absente, un fond coloré (ou les initiales / une icône) s'affiche.
