@@ -198,3 +198,4 @@ header .btn.sm{white-space:nowrap}
 @media(min-width:901px){.qg.q4{grid-template-columns:repeat(4,1fr)}}
 .qg.q4 a:last-child{grid-column:auto}
 .fph{background:#fff;border:1px solid var(--line)}
+.form select{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:inherit;margin-top:6px}
