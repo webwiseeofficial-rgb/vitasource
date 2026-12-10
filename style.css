@@ -194,3 +194,7 @@ html[dir=rtl] .lnk .i{transform:scaleX(-1)}
 @media(max-width:560px){.frow{grid-template-columns:1fr}.cols5{grid-template-columns:1fr}.gams.g5{grid-template-columns:repeat(2,1fr)}.gams .gi .i{width:32px;height:32px}}
 @media(max-width:1400px){.tel{display:none}}
 header .btn.sm{white-space:nowrap}
+
+@media(min-width:901px){.qg.q4{grid-template-columns:repeat(4,1fr)}}
+.qg.q4 a:last-child{grid-column:auto}
+.fph{background:#fff;border:1px solid var(--line)}
