@@ -6,4 +6,4 @@ var o=f.o.value.trim(),p={devis:'Demande de devis',formation:'Demande de formati
 var subj=p?(o?p+' – '+o:p):(o||'Demande de contact');
 var body=f.msg.value+'\n\n— '+f.n.value+(f.e.value?'\n'+f.e.value:'')+'\n'+f.m.value+(f.t.value?'\n'+f.t.value:'');
 if(via==='whatsapp'){window.open('https://wa.me/213557423524?text='+encodeURIComponent(subj+'\n\n'+body),'_blank','noopener');return}
-location.href='mailto:m.louhibi@vitasource-dz.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body)});})();
+location.href='mailto:contact@vitasource-dz.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body)});})();
